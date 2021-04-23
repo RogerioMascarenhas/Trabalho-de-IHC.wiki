@@ -44,6 +44,7 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
 
 
 **- Aplicações e benefícios:** O Duolingo, além das aplicações e benefícios já mencionados usa uma abordagem orientada a dados voltada à educação, e portanto a cada passo o sistema mede quais questões os usuários sentiram dificuldade e que tipos de erros foram cometidos. O sistema então agrega os dados e os customiza a partir dos padrões que foram identificados, aumentando a eficácia da abordagem.
+
 **- Área de nicho:** A ambientação agradável e hospitaleiro com uma tematização suave e descompromissada, além das técnicas apresentadas, levam a direcionar o publico alvo desses fatores , um publico mais jovem e infantil mesmo levando em consideração que estes fatores já são objetivos e princípios que uma plataforma que se preocupa com o IHC, com a acessibilidade e usabilidade do maior e melhor jeito possível do maior numero de usuários exige.
 
 
