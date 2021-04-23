@@ -17,6 +17,8 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
      
 **-Visão geral :** A navegação pelo website é simples e bem feita, onde o produto principal do site é tratado no main page principal, enquanto as páginas auxiliares que tratam outros assuntos pertinentes a própria utilização da plataforma e a personalização do produto estão bem dividas e bem expostas.
 
+A aba de opções de linguagens é bem grande, com uma grande variedade de línguas  ''Maternas'' e línguas ''alvo'' de aprendizado, o inicio do aprendizado é focado no nivelamento atual do  e rendimento do usuário, utilizando o sistema semelhante a jogos , convidando e desafiando o usuário.
+
 **- Facilidade de uso:** A utilização do website é bastante fácil e simples, tanto pela temática convidativa e infantil textos escritos em caixa alta quanto pela própria metodologia de ensino, em que crianças de diversas culturas e países diferentes são capazes de utilizar uma versão do website pronta e preparada para acomodar a sua língua de origem, sem precisar de conhecimento básico em demais idiomas, graças a utilização conjunta de palavras, textos, imagens e sons para auxiliar no entendimento e na aprendizagem.
 
 **- Lista de features e serviços fornecidos:** Além das aulas e funções de personalização oferecidos gratuitamente( alteração de paleta de cores, nicknames, uso de desenhos e animações e escolha da aula e do objeto a ser estudado.), ele também oferece funções para criação de metas, tradando os exercícios como jogos , um serviço premium básico que remove as propagandas(as 2 fontes de renda principais do website), e acesso direto a uma comunidade com interesses e objetivos semelhantes e funções gameficadas a partir do momento em que você se torna um usuário:
@@ -52,6 +54,6 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
 
 
 
-**5.Comentários:** É uma ótima plataforma,o site é bem responsivo, não tive problemas pessoais com bugs ou demais problemas a anos atrás e a excelencia de qualidade se mantém até hoje. Ele segue bem os princípios de IHC, que possui um design que conforta bastante os usuários além de garantir uma ótima acessibilidade e usabilidade.
+**5.Comentários:** É uma ótima plataforma, o site é bem responsivo, não tive problemas pessoais com bugs ou demais problemas a anos atrás e a excelência de qualidade se mantém até hoje. Ele segue bem os princípios de IHC, que possui um design que conforta bastante os usuários além de garantir uma ótima acessibilidade e usabilidade.
 
 
