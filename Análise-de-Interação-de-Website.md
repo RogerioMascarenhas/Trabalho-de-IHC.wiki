@@ -20,6 +20,8 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
 **- Facilidade de uso:** A utilização do website é bastante fácil e simples, tanto pela temática convidativa e infantil textos escritos em caixa alta quanto pela própria metodologia de ensino, em que crianças de diversas culturas e países diferentes são capazes de utilizar uma versão do website pronta e preparada para acomodar a sua língua de origem, sem precisar de conhecimento básico em demais idiomas, graças a utilização conjunta de palavras, textos, imagens e sons para auxiliar no entendimento e na aprendizagem.
 
 **- Lista de features e serviços fornecidos:** Além das aulas e funções de personalização oferecidos gratuitamente( alteração de paleta de cores, nicknames, uso de desenhos e animações e escolha da aula e do objeto a ser estudado.), ele também oferece funções para criação de metas, tradando os exercícios como jogos , um serviço premium básico que remove as propagandas(as 2 fontes de renda principais do website), e acesso direto a uma comunidade com interesses e objetivos semelhantes e funções gameficadas a partir do momento em que você se torna um usuário:
+
+**São todas features que tem como objetivo, aumentar a interação do aluno com o conteúdo educativo.**
    
 **Pontos:** São conquistados cada vez que você conclui lições e avança no curso,
    
