@@ -33,11 +33,11 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
    
 **Lingotes:** São joias virtuais que podem ser obtidas e gastas em brindes interessantes.
  
- ** Ofensiva:** Função que conta quantos dias seguidos você pratica o idioma escolhido.
+** Ofensiva:**  Função que conta quantos dias seguidos você pratica o idioma escolhido.
   
- **Nota de fluência:** Função que usa os dados da aula para medir o seu nível de aprendizado da língua.
+**Nota de fluência:** Função que usa os dados da aula para medir o seu nível de aprendizado da língua.
   
- **Troféu:** uma meta para alcançar.
+**Troféu:** Uma meta para alcançar.
 
 
 
