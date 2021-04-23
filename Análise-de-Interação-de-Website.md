@@ -21,11 +21,11 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
 
 **- Lista de features e serviços fornecidos:** Além das aulas e funções de personalização oferecidos gratuitamente( alteração de paleta de cores, nicknames, uso de desenhos e animações e escolha da aula e do objeto a ser estudado.), ele também oferece funções para criação de metas, tradando os exercícios como jogos , um serviço premium básico que remove as propagandas(as 2 fontes de renda principais do website), e acesso direto a uma comunidade com interesses e objetivos semelhantes e funções gameficadas a partir do momento em que você se torna um usuário:
    
-**Pontos: ** São conquistados cada vez que você conclui lições e avança no curso,
+**Pontos:** São conquistados cada vez que você conclui lições e avança no curso,
    
-**Ranking: ** é uma competição amistosa com pessoas que estão aprendendo o mesmo idioma,
+**Ranking:** É uma competição amistosa com pessoas que estão aprendendo o mesmo idioma,
    
-**Ouro:** serve para reforçar o conhecimento obtido e manter uma árvore dourada,
+**Ouro:** Serve para reforçar o conhecimento obtido e manter uma árvore dourada,
    
 **Atalhos:** São testes rápidos para ajustar/adiantar o seu nível de inglês percebido pelo website.
   
