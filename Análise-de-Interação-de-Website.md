@@ -51,6 +51,6 @@ A plataforma busca cumprir o seu objetivo , criando um ambiente para o usuário 
 
 
 
-**5.Comentários:** É uma ótima plataforma, que segue bem os princípios de IHC, que possui um design que conforta bastante os usuários além de garantir uma ótima acessibilidade e usabilidade para os.
+**5.Comentários:** É uma ótima plataforma,o site é bem responsivo, não tive problemas pessoais com bugs ou demais problemas a anos atrás e a excelencia de qualidade se mantém até hoje. Ele segue bem os princípios de IHC, que possui um design que conforta bastante os usuários além de garantir uma ótima acessibilidade e usabilidade.
 
 
